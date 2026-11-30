@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/AT24C256C-I²C-Compatible-(Two-Wire)-Serial-EEPROM-256-Kbit-(32,768x8).pdf" />
+    <File Path="docs/AT24C256C-I²C-Compatible-(Two-Wire)-Serial-EEPROM-256-Kbit-(32,768x8).txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="App/HomeLabsOne.TinyCLR.Drivers.Memory.At24c256.App.csproj" Id="d65ce240-c284-4d34-b83a-b1ca2bedf2b0">
+    <Deploy />
+  </Project>
+  <Project Path="HomeLabsOne.TinyCLR.Drivers.Memory.At24c256.csproj" Id="ecd48892-597e-dd6f-56b8-333a456cc6f5" />
+</Solution>
