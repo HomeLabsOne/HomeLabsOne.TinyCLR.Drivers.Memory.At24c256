@@ -4,7 +4,7 @@ TinyCLR driver for the Microchip AT24C256C 256-Kbit (32-KiB) I2C serial EEPROM.
 
 ## Requirements
 
-- .NET and TinyCLR OS 3.0.3.1000
+- .NET and TinyCLR OS 3.0.4.1000
 
 ## Usage
 
@@ -34,4 +34,4 @@ The `App` project contains a hardware smoke test that saves and restores four by
 
 ## TinyCLR OS
 
-Designed for embedded development using .NET and TinyCLR OS 3.0.3.1000.
+Designed for embedded development using .NET and TinyCLR OS 3.0.4.1000.
